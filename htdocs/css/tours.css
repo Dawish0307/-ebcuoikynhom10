@@ -1,0 +1,170 @@
+/* ========== GIÁ TOUR (trong card ở destinations.css) ========== */
+.tour-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #1072f1;
+    margin: 8px 0 12px;
+}
+/* ========== THANH TÌM KIẾM TOUR ========== */
+.tour-search-container {
+    max-width: 600px;
+    margin: 30px auto 10px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.tour-search-form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.tour-search-form input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.tour-search-form input[type="text"]:focus {
+    border-color: #1072f1; /* Đổi màu viền khi click vào ô nhập */
+}
+
+.tour-search-form button {
+    padding: 12px 25px;
+    background-color: #20b2d6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.tour-search-form button:hover {
+    background-color: #0188f7; /* Đậm màu hơn một chút khi di chuột */
+}
+
+
+/* ========== TRANG ĐẶT TOUR / BOOKING ========== */
+.booking-wrap {
+    padding: 30px 20px 60px;
+    max-width: 700px;
+}
+
+.booking-box {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.booking-box h2 {
+    font-size: 20px;
+    color: #1a1a1a;
+    margin-bottom: 15px;
+}
+
+.booking-box p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+.booking-img {
+    width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Form đặt tour */
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.pay-option {
+    display: block;
+    font-weight: normal;
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.pay-option input {
+    margin-right: 8px;
+}
+
+/* Kết quả đặt tour thành công */
+.booking-success h2 {
+    color: #1a6b4a;
+}
+
+.booking-bank-info {
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.booking-bank-info h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+/* ========== TRANG TOUR CỦA TÔI (LỊCH SỬ ĐẶT TOUR) ========== */
+.booking-history-item {
+    margin-bottom: 18px;
+}
+
+.booking-history-head {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 14px;
+}
+
+.booking-history-img {
+    width: 110px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.booking-history-head h2 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.booking-history-detail p {
+    margin-bottom: 6px;
+}
